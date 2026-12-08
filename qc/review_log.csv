@@ -1,0 +1,12 @@
+image,issue,status,reason,reviewer
+d22_wa01.jpg,Thieu skeleton Pose Job 1 trong exports/before/pose.xml du OMS co person tai S3,fixed,Da ve bo sung 1 skeleton person seat=S3 (11 visible / 2 occluded / 4 outside) vao exports/after/pose.xml,Nguyen Van Quang
+d22_wa03.jpg,Thieu skeleton Pose Job 1 trong exports/before/pose.xml du OMS co 2 person tai S3 va S5,fixed,Da ve bo sung 2 skeleton seat=S3 va seat=S5 vao exports/after/pose.xml,Nguyen Van Quang
+d22_wa04.jpg,Thieu skeleton Pose Job 1 trong exports/before/pose.xml du OMS co 1 tre tai S3,fixed,Da ve bo sung 1 skeleton person seat=S3 (17 visible) vao exports/after/pose.xml,Nguyen Van Quang
+d22_wa08.jpg,Pose before trung seat=S3 cho ca 2 nguoi; ban Long thieu can_review=true cho tre em va khac occluded,fixed,Da sua 1 skeleton thanh seat=S5 va bat can_review=true cho box tre em; doi chieu doc lap dat IoU 0.909-0.979,Le Viet Long
+d22_wa09.jpg,Pose before sai seat=S3 va checker bao R_SCOPE (5 visible / 2 occluded / 10 outside),confirmed,Da sua seat=S5 khop OMS; xac nhan ca UNCERTAIN_SCOPE hop le do nguoi ngoi bi che nhieu phan than duoi nen giu nguyen skeleton,Le Viet Long
+d22_wa12.jpg,Ban Phat gan item o seat=S5 trong khi ban chot nhom gan S3,confirmed,Da doi chieu anh goc va chot thong nhat theo ban exports/after/oms.xml,Pham Tien Phat
+d22_wa13.jpg,Ban dau item S5 co IoU 0.838 va lech co occluded giua 2 luot gan,fixed,Da nan lai box item S5 va thong nhat occluded; ban after dat IoU 0.875-0.979 va khop hoan toan ban doc lap,Pham Tien Phat
+d22_wa15.jpg,Ban Long doc lap thieu child_seat S5 va thieu can_review=true; luot 1 lech belt,fixed,Ban after du 3 box (person S3/S5 va child_seat S5) bat can_review=true cho tre va dat IoU 0.943-0.991,Le Viet Long
+d22_wa16.jpg,Ban Phat co them item S3 so voi ban chot chi co child_seat S5,confirmed,Da doi chieu anh goc wa16 va giu ban exports/after/oms.xml voi child_seat S5,Pham Tien Phat
+d22_wa17.jpg,Ban Long doc lap quen bat can_review=true cho box age=child (R_CHILD_REVIEW_FLAG),fixed,Ban after da bat can_review=true cho box child tai S3 va dat IoU 0.954-0.963 voi ban doc lap,Le Viet Long
+d22_wa20.jpg,Pose before va ban Long de seat=S3 trong khi person ngoi tai S5,fixed,Da sua skeleton thanh seat=S5 khop OMS person trong exports/after/pose.xml,Nguyen Van Quang

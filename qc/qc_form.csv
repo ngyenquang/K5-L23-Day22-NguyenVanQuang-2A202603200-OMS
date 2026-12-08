@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"20 anh d22_wa01-wa20 du box person (gom 7 box tre em tren wa04/08/13/15/17/18/20) trong exports/after/oms.xml",Le Viet Long
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"12 box child_seat da gan du bao gom ghe trong tai wa05/06/07/09/16/17/18/20",Le Viet Long
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Chi dung S3/S4/S5 theo zoe_rear_v1 (0 loi E_SEAT_LAYOUT); trung ghe chi la person + child_seat hop le tai wa04/08/13/15/17/18/20",Le Viet Long
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"7/7 box age=child da bat can_review=true (7 R_PENDING trong reports/after/issues.csv; 0 loi R_CHILD_REVIEW_FLAG)",Le Viet Long
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Thong nhat fastened/not_fastened/unknown theo anh goc sau doi chieu 2 luot (wa15 da chot belt=unknown/not_fastened)",Le Viet Long
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"5 box item tai wa10/12/13/19 chi gan vat the roi; khong gan bo phan co dinh cua xe",Le Viet Long
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Box om sat phan nhin thay (doi chieu 2 luot dat IoU 0.909-0.993); da ra soat co occluded tai wa08/13/17/20",Le Viet Long
+8,Đã lưu và export XML đủ thuộc tính?,yes,"Du 4 file XML trong exports/before va exports/after (20 anh OMS 39 box; 8 anh Pose 9 skeleton); da chay strip-metadata va checker n_error=0",Le Viet Long
